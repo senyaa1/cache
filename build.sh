@@ -1,6 +1,6 @@
 #!/bin/bash
 
 OUTDIR=out/
-
-cmake . -B $OUTDIR
+# rm -rf ${OUTDIR}
+cmake . -B $OUTDIR -G Ninja
 cmake --build  $OUTDIR
